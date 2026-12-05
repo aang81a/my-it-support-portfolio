@@ -33,6 +33,7 @@ I am transitioning into entry-level **IT Support**, with a focus on user support
 | **04** | [Internal Support Notes](./PROJECTS/04-internal-support-notes/README.md) | Internal reference guides for recurring checks, troubleshooting steps, and support workflows |
 | **05** | [IT Diagnostic Tool](./PROJECTS/05-it-diagnostic-tool/README.md) | A PowerShell-based support information collection tool for efficient first-level troubleshooting |
 | **06.04** | [Network Troubleshooting Cases](./PROJECTS/06-network-troubleshooting/README-case-04.md) | IPv4 misconfiguration, DHCP restore, `ipconfig`, `ping`, and Ethernet vs Wi-Fi vs mobile hotspot comparison |
+| **06.05** | [Network Troubleshooting Cases](./PROJECTS/06-network-troubleshooting/case-05/wifi-authentication-failure.md) | new |
 | **07.01** | [Ticketing Practice](./PROJECTS/07-ticketing-practice/README.md) | Helpdesk ticket handling for incidents and service requests, documentation, scope checks, user updates, resolution notes, and escalation awareness |
 | **08** |  Research, Security & IT  |  *(Planned)* | 
 | **09** | [Remote Support Tools Workflow](./PROJECTS/09-remote-support-simulation/README.md) | Remote support workflow practice using TeamViewer and AnyDesk |
