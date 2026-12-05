@@ -17,12 +17,12 @@ The goal was to identify which storage devices were detected by BIOS, separate h
 
 ## Project Structure
 
-| File / Folder | Description |
+| Document | Description |
 |---|---|
-| [01-analysis.md](01-analysis.md) | initial device and issue analysis |
-| [02-troubleshooting-steps.md](02-troubleshooting-steps.md) | step-by-step troubleshooting workflow |
-| [03-backup-and-data-check.md](03-backup-and-data-check.md) | data check and backup documentation |
-| [images/](images/) | photos and screenshots from the hardware case |
+| [01-analysis.md](01-analysis.md) | ASUS desktop hardware assessment, BIOS findings, Samsung IDE/PATA HDD detection, and boot failure analysis |
+| [02-troubleshooting-steps.md](02-troubleshooting-steps.md) | Physical connection checks, BIOS boot priority tests, boot error investigation, and WD SATA HDD testing |
+| [03-backup-and-data-check.md](03-backup-and-data-check.md) | Data-loss prevention, WD SATA HDD file access, Seagate USB backup, and planned verification |
+| [images/](images/) | Supporting hardware photographs and BIOS screenshots |
 
 ---
 
