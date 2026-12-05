@@ -115,9 +115,9 @@ Example boot order used during testing:
 
 ```text
 1st Boot Device: PM-SAMSUNG SP1203N
-2nd Boot Device: ATAPI CD-ROM
-3rd Boot Device: ASUS DRW-1608P3S
-4th Boot Device: Floppy / Disabled
+2nd Boot Device: ASUS DRW-1608P3S
+3rd Boot Device: ATAPI CD-ROM
+4th Boot Device: 1st FLOPPY DRIVE
 ```
 
 Even after the Samsung hard drive was selected as the first boot device, the system displayed:
