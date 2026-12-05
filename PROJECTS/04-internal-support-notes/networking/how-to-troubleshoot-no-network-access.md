@@ -58,13 +58,14 @@ Check the following before changing network settings:
 1. Confirm whether the issue affects one device or multiple devices.
 2. Confirm whether the user is connected by Wi-Fi, Ethernet, or VPN.
 3. Check whether the network adapter is enabled.
-4. Verify IP configuration using `ipconfig`.
-5. Check whether the device has a valid IP address, subnet mask, default gateway, and DNS server.
-6. Test connectivity to the local gateway using `ping`.
-7. Test external connectivity, for example with `ping 8.8.8.8`.
-8. Test name resolution if DNS is suspected, for example with `ping google.com`.
-9. Restart the browser, network adapter, or device if needed.
-10. Escalate the issue if the problem appears to affect multiple users, network infrastructure, DNS, DHCP, VPN, or firewall rules.
+4. If Wi-Fi authentication fails, generate the Windows WLAN Report using `netsh wlan show wlanreport` to examine connection failures, security events, and possible credential mismatches.
+5. Verify IP configuration using `ipconfig`.
+6. Check whether the device has a valid IP address, subnet mask, default gateway, and DNS server.
+7. Test connectivity to the local gateway using `ping`.
+8. Test external connectivity, for example with `ping 8.8.8.8`.
+9. Test name resolution if DNS is suspected, for example with `ping google.com`.
+10. Restart the browser, network adapter, or device if needed.
+11. Escalate the issue if the problem appears to affect multiple users, network infrastructure, DNS, DHCP, VPN, or firewall rules.
 
 ---
 
