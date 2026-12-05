@@ -15,6 +15,17 @@ The goal was to identify which storage devices were detected by BIOS, separate h
 
 ---
 
+## Project Structure
+
+| File / Folder | Description |
+|---|---|
+| [01-analysis.md](01-analysis.md) | initial device and issue analysis |
+| [02-troubleshooting-steps.md](02-troubleshooting-steps.md) | step-by-step troubleshooting workflow |
+| [03-backup-and-data-check.md](03-backup-and-data-check.md) | data check and backup documentation |
+| [images/](images/) | photos and screenshots from the hardware case |
+
+---
+
 ## Lab Context
 
 This case was performed as part of a beginner IT support home lab. The environment included multiple older desktop computers, internal hard drives, IDE/PATA and SATA connections, optical drives, and external storage devices.
