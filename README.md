@@ -53,8 +53,12 @@ I am transitioning into entry-level **IT Support**, with a focus on user support
 ### Troubleshooting
 - Hardware troubleshooting
 - Storage troubleshooting and backup awareness
+- BIOS storage detection and boot failure diagnostics
+- IDE/PATA and SATA storage testing and troubleshooting
 - Basic Windows support
 - Basic network troubleshooting
+- Wi-Fi connection troubleshooting
+- Basic Wi-Fi diagnostics using Windows WLAN Report
 - IPv4 and DHCP troubleshooting
 - Command Prompt diagnostics
 - Scope and impact checks
@@ -68,7 +72,8 @@ I am transitioning into entry-level **IT Support**, with a focus on user support
 - Windows 11 Pro installation and configuration
 - Windows Server 2025 installation and configuration
 - Virtual networking and static IPv4 configuration
-- Windows Firewall configuration
+- Wireless router setup and configuration
+- Windows Firewall rule configuration
 - Active Directory Domain Services (AD DS) setup
 - DNS configuration and verification
 - Windows 11 domain join and authentication
