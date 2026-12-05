@@ -161,25 +161,23 @@ C:\ProgramData\Microsoft\Windows\WlanReport\wlan-report-latest.html
 
 The WLAN Report provides wireless connection history, connection failures, adapter information, security events, and disconnect reasons.
 
+---
+
 ### Connection Failure Summary
 
 ![WLAN Session Summary](./screenshots/01-wlan-session-summary.png)  
 
-The generated report recorded:
-
-| Session Status | Count |
-|---|---:|
-| Successful sessions | 2 |
-| Failed sessions | 22 |
-| Warnings | 26 |
-
 These figures cover all wireless sessions included in the three-day report, not exclusively the affected router network.
+
+---
 
 ### WLAN AutoConfig Events
 
 ![Wireless Security Events](./screenshots/02-wireless-security-events.png)  
 
 ![WLAN Connection Failure](./screenshots/03-wlan-connection-failure.png)  
+
+![Repeated Authentication Issue](./screenshots/04-repeated-authentication-issue.png)  
 
 The affected network showed repeated wireless security events.
 
@@ -191,9 +189,9 @@ The affected network showed repeated wireless security events.
 
 The repeated connection failures indicated that the wireless connection process was not completing successfully.
 
-### Security Diagnostic Hint
+---
 
-![Repeated Authentication Issue](./screenshots/04-repeated-authentication-issue.png)  
+### Security Diagnostic Hint
 
 Further examination of the original WLAN Report data identified the following diagnostic message:
 
