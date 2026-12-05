@@ -22,7 +22,7 @@ The focus is on connectivity issues, IPv4 configuration, DHCP behaviour, command
 | Case 02 - DNS Resolution Failure | DNS/name resolution troubleshooting | Planned |
 | Case 03 - Shared Folder Access Denied | Shared folder access and permission issue | Planned |
 | [Case 04 - IP Misconfiguration Across Multiple Devices](./case-04/case-04-ip-misconfiguration-across-multiple-devices.md) | Wrong static IPv4/DNS configuration, DHCP restore, Ethernet vs Wi-Fi vs mobile hotspot comparison | Completed ✅ |
-| [Case 05 - WiFi Authentication Failure](./case-05/wifi-authentication-failure.md) | ... | Completed ✅ |
+| [Case 05 - WiFi Authentication Failure](./case-05/wifi-authentication-failure.md) | Initial router setup, Wi-Fi authentication failure, Windows WLAN Report analysis, PSK mismatch diagnosis, and password configuration correction | Completed ✅ |  
 
 ---
 
