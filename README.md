@@ -48,7 +48,7 @@ I am transitioning into entry-level **IT Support**, with a focus on user support
 
 ---
 
-## 🛠 Support Skills
+## 🛠 Technical Skills 
 
 ### Troubleshooting
 - Hardware troubleshooting
