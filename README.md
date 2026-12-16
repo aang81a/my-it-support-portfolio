@@ -6,7 +6,7 @@ This portfolio documents my transition into IT Support through practical home la
 
 ## 📜 [Courses & Certifications](CERTIFICATIONS.md)
 
-### ▪ **Oct 2026 | Microsoft Foundations of IT Systems, Networking, and Data Protection | Microsoft (via Coursera)**
+#### ▪ **Oct 2026 | Microsoft Foundations of IT Systems, Networking, and Data Protection | Microsoft (via Coursera)**
 
 #### ▪ **Feb 2026 – Present | IT Support Specialist Career Path | Cisco Networking Academy**  
 
