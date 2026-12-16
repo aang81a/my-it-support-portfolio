@@ -177,7 +177,7 @@ More process screenshots are documented in the [Troubleshooting Log](troubleshoo
 
 ---
 
-## 🧠 Technical Skills Demonstrated
+## 🛠️ Technical Skills Demonstrated
 
 - **Automation thinking:** used PowerShell to reduce repetitive manual collection of support-relevant system details.
 - **PowerShell script testing and refinement:** worked with an AI-assisted PowerShell script, tested it, identified issues, and refined the workflow for IT support use. Used commands such as `Get-CimInstance`, `Get-NetIPAddress`, `Out-File`, and `Out-String`.
