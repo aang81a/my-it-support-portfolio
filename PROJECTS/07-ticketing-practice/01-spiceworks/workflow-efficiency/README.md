@@ -7,6 +7,8 @@
 
 # Workflow Efficiency Ticketing Practice
 
+![Ticketing](https://img.shields.io/badge/Ticketing-Incident_Management-blue)  
+
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 ![Tool](https://img.shields.io/static/v1?label=Tool&message=Spiceworks&color=orange)
 ![Skill](https://img.shields.io/static/v1?label=Skill&message=Ticketing%20Practice&color=blue)
