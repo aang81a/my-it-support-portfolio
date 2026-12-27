@@ -129,7 +129,7 @@ The workflow-efficiency practice shows how combined Spiceworks features can make
 
 Selected Spiceworks features used in this project:
 
-- canned responses — for consistent communication
-- knowledge base articles — for reusable guidance
-- ticket rules — for structured handling
-- ticket status views and filters — for tracking open and closed tickets
+- canned responses: for consistent communication
+- knowledge base articles: for reusable guidance
+- ticket rules: for structured handling
+- ticket status views and filters: for tracking open and closed tickets
