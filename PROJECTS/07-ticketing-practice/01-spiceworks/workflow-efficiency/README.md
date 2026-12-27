@@ -5,6 +5,13 @@
 ![Skill](https://img.shields.io/badge/Skill-Ticketing%20Practice-blue)  
 ![Focus](https://img.shields.io/badge/Focus-Workflow%20Efficiency-lightgrey)  
 
+# Workflow Efficiency Ticketing Practice
+
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Tool](https://img.shields.io/badge/Tool-Spiceworks-orange)
+![Skill](https://img.shields.io/badge/Skill-Ticketing%20Practice-blue)
+![Focus](https://img.shields.io/badge/Focus-Workflow%20Efficiency-lightgrey)
+
 ---
 
 ## Purpose
